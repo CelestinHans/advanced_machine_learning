@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+.venv_aml/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS noise
+.DS_Store
+*.swp
+
+# Training artifacts
+catboost_info/
+*.tfevents*
+
+# Outputs
+submission*.csv
+
+# Windows metadata
+*Zone.Identifier
